@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "pc": {
-    "version": "0.9.5",
-    "size": 20514141,
-    "sha256": "2f49f4a102a4d68b78811a52487f3eedf6c38532a4ebd74da7afb669796bd946",
-    "path": "docs/releases/pc/v0.9.5/GameTrack.exe"
+    "version": "0.9.6",
+    "size": 20514915,
+    "sha256": "408a54fbe07e7952a06c626596e821d629301a5160230bae9f2696a8d43d87f4",
+    "path": "docs/releases/pc/v0.9.6/GameTrack.exe"
   },
   "phone": {
     "version": "0.9.3"
