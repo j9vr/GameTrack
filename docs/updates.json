@@ -8,5 +8,13 @@
   },
   "phone": {
     "version": "0.9.3"
+  },
+  "android": {
+    "version": "0.2.1",
+    "size": 66183,
+    "sha256": "8115f41f648f967d3e261ae540e4c2a761eb6d08efbbb0ffef60eadc80e60b43",
+    "path": "docs/releases/android/v0.2.1/GameTrack.apk",
+    "version_code": 4,
+    "signer_sha256": "1714979bfed3850939ace73de9b06c29a112658105f9831b118deb41a035f493"
   }
 }
