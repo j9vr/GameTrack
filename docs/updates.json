@@ -10,11 +10,11 @@
     "version": "0.9.3"
   },
   "android": {
-    "version": "0.2.5",
+    "version": "0.3.0",
     "size": 70279,
-    "sha256": "7f96f0f32a7ac5410d84b5e521f0800a6f809856097a33998246907a801b04e2",
-    "path": "docs/releases/android/v0.2.5/GameTrack.apk",
-    "version_code": 8,
+    "sha256": "b03a834b09afe42bc2f5db7c3581c92b04be9586c98944e0cf3481dc74ec1d23",
+    "path": "docs/releases/android/v0.3.0/GameTrack.apk",
+    "version_code": 9,
     "signer_sha256": "1714979bfed3850939ace73de9b06c29a112658105f9831b118deb41a035f493"
   }
 }
