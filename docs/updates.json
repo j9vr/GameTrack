@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "pc": {
-    "version": "2.2.2",
-    "size": 32466256,
-    "sha256": "c319bc2acdb8e35c6de6ac132d5abca30590d7d96c663d9ad08706b6588c6a29",
-    "path": "docs/releases/pc/v2.2.2/GameTrack.exe"
+    "version": "2.2.3",
+    "size": 32467107,
+    "sha256": "5e13764a7ec20d96a5157ac325001d60cdf3afad5ce2d017395cf000aff72820",
+    "path": "docs/releases/pc/v2.2.3/GameTrack.exe"
   },
   "phone": {
     "version": "0.9.3"
@@ -18,9 +18,9 @@
     "signer_sha256": "1714979bfed3850939ace73de9b06c29a112658105f9831b118deb41a035f493"
   },
   "setup": {
-    "version": "2.2.2",
-    "size": 34224157,
-    "sha256": "5515a0776cc0857da51e239f3bbb0439663f6c736151101575a438995614b53a",
-    "path": "docs/releases/setup/v2.2.2/GameTrack-Setup.exe"
+    "version": "2.2.3",
+    "size": 34224678,
+    "sha256": "d0d345b35323a642f892f008a150ed656cd3ea46b903d290c16514d62c8911e0",
+    "path": "docs/releases/setup/v2.2.3/GameTrack-Setup.exe"
   }
 }
